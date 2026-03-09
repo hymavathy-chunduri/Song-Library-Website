@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>My Music</title>
+
+        <style>
+            *
+            {
+                margin:0;
+                padding:0;
+                box-sizing:border-box;
+                font-family:Arial, Helvetica, sans-serif;
+            }
+
+            body
+            {
+                background-color:#ffffff;
+                color:rgb(73, 70, 70);
+            }
+
+            .sidebar
+            {
+                width:100%;
+                height: 65px;
+                background-color:#ebebeb;
+                border: #b3b3b3;
+                padding:15px 40px;
+                display:flex;
+                align-items:center;
+                justify-content:space-between;
+            }
+
+            .logo
+            {
+                font-size:40px;
+                font-weight:bold;
+                color:#a20e0e;
+            }
+
+            .nav-links a
+            {
+                text-decoration: none;
+                color:#666565;
+                margin-left:25px;
+                font-size:16px;
+            }
+
+            .nav-links a:hover
+            {
+                color:rgb(0, 0, 0);
+            }
+
+            .main
+            {
+                padding:30px 40px;
+            }
+
+            .header
+            {
+                font-weight:bold;
+                color:#a20e0e;
+                font-size:24px;
+                margin-bottom:25px;
+            }
+
+            .songs
+            {
+                display:grid;
+                grid-template-columns:repeat(auto-fit, minmax(200px, 1fr));
+                gap:25px;
+            }
+
+            .card
+            {
+                background-color:#ffffff;
+                padding:15px;
+                border-radius:8px;
+                margin: 15px;
+            }
+
+            .card:hover
+            {
+                background-color:#dedede;
+            }
+
+            .card img
+            {
+                width:100%;
+                height: 70%;
+                border-radius:6px;
+                margin-bottom:10px;
+            }
+
+            .song-title
+            {
+                font-size:15px;
+                font-weight:bold;
+            }
+
+            .artist
+            {
+                font-size:13px;
+                color:#b3b3b3;
+            }   
+
+            input
+            {
+                border-radius: 25px;
+                padding: 12px;
+                border: rgb(14, 14, 14);
+            } 
+        </style>
+    </head>
+
+    <body>
+
+        <div class="sidebar">
+            <div class = "logo">Music</div>
+            <div class = "nav-links">
+                <input type = "search" placeholder="search for songs">
+                <a href = "home.html">Home</a>
+                <a href = "lib.html">Your Library</a>
+                <a href = "profile.html">Profile</a>
+                <a href = "premium.html">Premium</a>  
+            </div>
+        </div>
+        <div class="main">
+            <div class="header">Women of Pop</div>
+
+            <div class="songs">
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/3zHq9ouUJQFQRf3cm1rRLu"><img src="https://imgs.search.brave.com/IIvAsCgkbju3aDUZqmKjJ1kJ0eRv_Vq2nBkumqj-Go8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzcwLzE2/LzAyLzcwMTYwMjcw/MTUzOTA1YWJmMmVm/MGRmZjFjMTI1OTMy/LmpwZw"> </a>
+                    <div class="song-title">Love me like you do</div>
+                    <div class="artist">Ellien Goulding</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/58HvfVOeJY7lUuCqF0m3ly" ><img src="https://upload.wikimedia.org/wikipedia/en/1/18/Elley_Duh%C3%A9_-_Middle_of_the_Night.png"> </a>
+                    <div class="song-title">MIDDLE OF THE NIGHT</div>
+                    <div class="artist">Elley Duhé</div>
+                </div>
+                
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/46u5B2WN4wryYLZuMAOmI4" ><img src="https://imgs.search.brave.com/ifmymCsGG4KWvHieRev37Ndyjkz4c_zvXKHuWw--UPk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pMS5z/bmRjZG4uY29tL2Fy/dHdvcmtzLTQ0bjBp/Yjc5S3dGZy0wLXQx/MDgweDEwODAuanBn"> </a>
+                    <div class="song-title">Hurts So Good</div>
+                    <div class="artist">Astrid S</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/2HRqTpkrJO5ggZyyK6NPWz" ><img src="https://imgs.search.brave.com/Xq8Me3ZQXiEkWhHrxHjeRLYOCLGSJULgQNx2r6qJs4I/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jLnNh/YXZuY2RuLmNvbS8z/NzkvU2hvcnQtbi1T/d2VldC1FbmdsaXNo/LTIwMjQtMjAyNDA4/MjMwNjQ2NTItNTAw/eDUwMC5qcGc"> </a>
+                    <div class="song-title">Espresso</div>
+                    <div class="artist">Sabrina Carpenter</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/1yvMUkIOTeUNtNWlWRgANS" ><img src="https://imgs.search.brave.com/3PwnaPUcwCDx1PKpLi1AHIRG0NWodWh19oSX9ccPQZ4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvZW4vdGh1bWIv/Yy9jYS9UaGlzX0lz/X0FjdGluZ18oRGVs/dXhlX0VkaXRpb24p/XyhPZmZpY2lhbF9B/bGJ1bV9Db3Zlcilf/YnlfU2lhLnBuZy8y/NTBweC1UaGlzX0lz/X0FjdGluZ18oRGVs/dXhlX0VkaXRpb24p/XyhPZmZpY2lhbF9B/bGJ1bV9Db3Zlcilf/YnlfU2lhLnBuZw"> </a>
+                    <div class="song-title">Unstoppable</div>
+                    <div class="artist">Sia</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/0fK7ie6XwGxQTIkpFoWkd1" ><img src="https://imgs.search.brave.com/mNDVUiaMZb0WftmoKEfjgbfhMEXgx2J9XjBK9Yz-ElA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/amVubmllLWJsYWNr/cGluay0xc3Qtc29s/by1hbGJ1bS1ydWJ5/LWFsYnVtLWNvdmVy/LXYwLXY2MGgxamh4/dGhlZTEuanBlZz93/aWR0aD02NDAmY3Jv/cD1zbWFydCZhdXRv/PXdlYnAmcz01ODk0/NWE3Mzk5MmUxN2Jh/ZWRmZjdhNTZiMjNk/NzZjYzgzNWNmMGFi"> </a>
+                    <div class="song-title">like JENNIE</div>
+                    <div class="artist">JENNIE</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/4DpNNXFMMxQEKl7r0ykkWA" ><img src="https://imgs.search.brave.com/kfTqMlFaheE2iSWlC7QMRXIxAMKKHdQ7XlHkKCguKBc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9mNC5i/Y2JpdHMuY29tL2lt/Zy9hNDE3MjEyMDQ0/Ml8xNi5qcGc"> </a>
+                    <div class="song-title">Play Date</div>
+                    <div class="artist">Melanie Martinez</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/6lanRgr6wXibZr8KgzXxBl" ><img src="https://i.pinimg.com/736x/cb/ec/72/cbec72c7705edfe27fa5ee0696b6d18c.jpg"> </a>
+                    <div class="song-title">a thousand years</div>
+                    <div class="artist">Christina Perri</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/42ydLwx4i5V49RXHOozJZq" ><img src="https://i.pinimg.com/736x/0b/e7/f0/0be7f028fb3ee1c883694af64fbcc2da.jpg"> </a>
+                    <div class="song-title">Scars To Your Beautiful</div>
+                    <div class="artist">Alessia Cara</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/4VxTzYm00mg82MuoT35Ja7" ><img src="https://i.pinimg.com/736x/8f/58/08/8f5808a36abb673f3eaa83a6d178b78b.jpg"> </a>
+                    <div class="song-title">CHANEL</div>
+                    <div class="artist">TYLA</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/1v1oIWf2Xgh54kIWuKsDf6" ><img src="https://i.pinimg.com/736x/da/a9/64/daa964407faf2d2a9a41fb660e67efa2.jpg"> </a>
+                    <div class="song-title">Runaway</div>
+                    <div class="artist">AURORA</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/0l0CvurVUrr2w3Jj1hOVFc" ><img src="https://i.pinimg.com/736x/4e/f1/38/4ef1382f3ab44b05f3f9425b1962977c.jpg"> </a>
+                    <div class="song-title">NO</div>
+                    <div class="artist">Meghan Trainor</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/2lnzGkdtDj5mtlcOW2yRtG" ><img src="https://i.pinimg.com/1200x/74/cc/16/74cc168bda6951a2cf76746ecaa2414c.jpg"> </a>
+                    <div class="song-title">Whenever,Wherever</div>
+                    <div class="artist">Shakira</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/6Uj1ctrBOjOas8xZXGqKk4" ><img src="https://i.pinimg.com/736x/ce/a8/2a/cea82a190db9f6619806ded242e5a5c5.jpg"> </a>
+                    <div class="song-title">Woman</div>
+                    <div class="artist">Doja Cat</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/1u8c2t2Cy7UBoG4ArRcF5g" ><img src="https://i.pinimg.com/736x/95/22/63/95226392f5ba5f6480a14b254d3a65c3.jpg"> </a>
+                    <div class="song-title">Blank Space</div>
+                    <div class="artist">Taylor Swift</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/23L5CiUhw2jV1OIMwthR3S" ><img src="https://i.pinimg.com/1200x/88/a4/45/88a4451c77ca85cd28d0dfb8dbbb4689.jpg"> </a>
+                    <div class="song-title">In the Name of Love</div>
+                    <div class="artist">Martin Garrix</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/1rfofaqEpACxVEHIZBJe6W" ><img src="https://i.pinimg.com/1200x/ec/33/d2/ec33d21d5856f4f9d93b17b28ade6262.jpg"> </a>
+                    <div class="song-title">Haven</div>
+                    <div class="artist">Camila cabello</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/5hx7w26Zi3zafMgvMTUqF6" ><img src="https://i.pinimg.com/736x/94/83/bc/9483bce9bce663f5ab724bec126a27f4.jpg"> </a>
+                    <div class="song-title">SNAP</div>
+                    <div class="artist">Rosa Linn</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/3d0WouFnFmr0K3kjeza3fF" ><img src="https://i.pinimg.com/1200x/8d/fc/3b/8dfc3b6516f7c2cac2e630d04c9331d6.jpg"> </a>
+                    <div class="song-title">Hips Don't Lie</div>
+                    <div class="artist">Shakira</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/1R0a2iXumgCiFb7HEZ7gUE" ><img src="https://i.pinimg.com/736x/bc/e9/56/bce9562bd142681985f93643727d1a14.jpg"> </a>
+                    <div class="song-title">Don't Blame Me</div>
+                    <div class="artist">Taylor swift</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/7ne4VBA60CxGM75vw0EYad" ><img src="https://i.pinimg.com/736x/74/c0/c2/74c0c2527866ba3a5b8cab45fe8499ef.jpg"> </a>
+                    <div class="song-title">That's So True</div>
+                    <div class="artist">Gracie Abrams</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/2tHwzyyOLoWSFqYNjeVMzj" ><img src="https://i.pinimg.com/736x/ee/58/1d/ee581d17056b9505bb079c90f665de83.jpg"> </a>
+                    <div class="song-title">Please Please Please</div>
+                    <div class="artist">Sabrina Carpenter</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/31TXxq8gfgYyrYClnYY48m" ><img src="https://i.pinimg.com/736x/dc/31/44/dc314402d5c0a3ba95068b3d58a8f039.jpg"> </a>
+                    <div class="song-title">The Fate of Ophelia</div>
+                    <div class="artist">Taylor Swift</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/2ekn2ttSfGqwhhate0LSR0" ><img src="https://i.pinimg.com/736x/dc/9e/11/dc9e11434fc7defe639f0c995d208cc8.jpg"> </a>
+                    <div class="song-title">New Rules</div>
+                    <div class="artist">Dua Lipa</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/53DDMPqgMWNrEeE3NjThKE" ><img src="https://i.pinimg.com/736x/bd/49/e3/bd49e3de949fd6667df37ebf8f02c06b.jpg"> </a>
+                    <div class="song-title">Cupid-Twin Version</div>
+                    <div class="artist">FIFTY FIFTY</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/6mXHLTZmyV9fOCH2OE4xBh" ><img src="https://i.pinimg.com/1200x/03/b2/ad/03b2ada892f18f458ed324a832a276fe.jpg"> </a>
+                    <div class="song-title">Build a Bitch</div>
+                    <div class="artist">Bella Poarch</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/5P3o95Jf0YBQRQ4j2XPpfC" ><img src="https://i.pinimg.com/736x/dc/12/72/dc1272557bcafcc68734b5c1a0cc14e2.jpg"> </a>
+                    <div class="song-title">Pink Venom</div>
+                    <div class="artist">BLACKPINK</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/1BxfuPKGuaTgP7aM0Bbdwr" ><img src="https://i.pinimg.com/1200x/76/be/e0/76bee00e7c139535f30b358a38b870d0.jpg"> </a>
+                    <div class="song-title">Cruel Summer</div>
+                    <div class="artist">Taylor Swift</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/3rUGC1vUpkDG9CZFHMur1t" ><img src="https://i.pinimg.com/736x/c9/c6/ab/c9c6ab97f857a098dc06cda55cd35d8c.jpg"> </a>
+                    <div class="song-title">greedy</div>
+                    <div class="artist">Tate McRae</div>
+                </div>
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/6FZDfxM3a3UCqtzo5pxSLZ" ><img src="https://i.pinimg.com/736x/b4/4c/42/b44c427e58ac41083c5fd8bc44c24d11.jpg"> </a>
+                    <div class="song-title">Without Me</div>
+                    <div class="artist">Halsey</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/6dOtVTDdiauQNBQEDOtlAB" ><img src="https://i.pinimg.com/1200x/3e/a3/ae/3ea3ae7ebda39514c4861d566c19503c.jpg"> </a>
+                    <div class="song-title">BIRDS OF A FEATHER</div>
+                    <div class="artist">Billie Eilish</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/5mHdCZtVyb4DcJw8799hZp" ><img src="https://i.pinimg.com/736x/a1/13/ed/a113edf00db4a1628bc2befb2ed85d6c.jpg"> </a>
+                    <div class="song-title">Escapism.</div>
+                    <div class="artist">RAYE</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/46kspZSY3aKmwQe7O77fCC" ><img src="https://i.pinimg.com/736x/0b/fa/31/0bfa313e8bedab93596c03f37ed4b90e.jpg"> </a>
+                    <div class="song-title">we can't be friends</div>
+                    <div class="artist">Ariana Grande</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/6HU7h9RYOaPRFeh0R3UeAr" ><img src="https://i.pinimg.com/736x/e1/01/5e/e1015e0c04e14788b7011d749e515839.jpg"> </a>
+                    <div class="song-title">Deja vu</div>
+                    <div class="artist">Olivia Rodrigo</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/2Fxmhks0bxGSBdJ92vM42m" ><img src="https://i.pinimg.com/1200x/bf/04/ca/bf04ca263732fa25ce34a3d1011a7aea.jpg"> </a>
+                    <div class="song-title">bad guy</div>
+                    <div class="artist">Billi Eilish</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/1PtQJZVZIdWIYdARpZRDFO" ><img src="https://i.pinimg.com/736x/87/d1/92/87d19223a88de024f092ddcf81b2e24d.jpg"> </a>
+                    <div class="song-title">Running Up That Hill</div>
+                    <div class="artist">Kate Bush</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/5aIVCx5tnk0ntmdiinnYvw" ><img src="https://upload.wikimedia.org/wikipedia/en/6/61/Tyla_-_Water.png"> </a>
+                    <div class="song-title">Water</div>
+                    <div class="artist">Tyla</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/4fouWK6XVHhzl78KzQ1UjL" ><img src="https://i.pinimg.com/736x/c1/3b/84/c13b8493794c84743dc34bdba8cce1a6.jpg"> </a>
+                    <div class="song-title">abcdefu</div>
+                    <div class="artist">GAYLe</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/2XU0oxnq2qxCpomAAuJY8K" ><img src="https://imgs.search.brave.com/Xia2nWuc1H5s81KjWE2w-_mhvwbPWekCitCEy9JxI3g/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90b3Bn/aGFuYW11c2ljLmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/NS8wNy9Ub25lcy1B/bmQtSS1EYW5jZS1N/b25rZXktNTAweDUw/MC5qcGc"> </a>
+                    <div class="song-title">Dance Monky</div>
+                    <div class="artist">Tones And I</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/0laYHRpNTS6i8FXdupHkJ4" ><img src="https://i.pinimg.com/1200x/75/b6/b3/75b6b376db1ab91a9a183b8aa1324530.jpg"> </a>
+                    <div class="song-title">Love You Like A Love Song</div>
+                    <div class="artist">Selena Gomez</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/1kuGVB7EU95pJObxwvfwKS" ><img src="https://i.pinimg.com/1200x/ff/f8/37/fff8375390bdfd13ee8223ae4ec11b45.jpg"> </a>
+                    <div class="song-title">Vampire</div>
+                    <div class="artist">Olivia Rodrigo</div>
+                </div>
+
+                                
+                
+            </div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>My Music</title>
+
+        <style>
+            *
+            {
+                margin:0;
+                padding:0;
+                box-sizing:border-box;
+                font-family:Arial, Helvetica, sans-serif;
+            }
+
+            body
+            {
+                background-color:#ffffff;
+                color:rgb(73, 70, 70);
+            }
+
+            .sidebar
+            {
+                width:100%;
+                height: 60px;
+                background-color:#ebebeb;
+                border: #b3b3b3;
+                padding:15px 40px;
+                display:flex;
+                align-items:center;
+                justify-content:space-between;
+            }
+
+            .logo
+            {
+                font-size:40px;
+                font-weight:bold;
+                color:#a20e0e;
+            }
+
+            .nav-links a
+            {
+                text-decoration: none;
+                color:#666565;
+                margin-left:25px;
+                font-size:16px;
+            }
+
+            .nav-links a:hover
+            {
+                color:rgb(0, 0, 0);
+            }
+
+            .main
+            {
+                padding:30px 40px;
+            }
+
+            .header
+            {
+                font-weight:bold;
+                color:#a20e0e;
+                font-size:24px;
+                margin-bottom:25px;
+            }
+
+            .songs
+            {
+                display:grid;
+                grid-template-columns:repeat(auto-fill, minmax(200px, 1fr));
+                gap:15px;
+            }
+
+            .card
+            {
+                background-color:#ffffff;
+                padding:15px;
+                border-radius:8px;
+                margin: 15px;
+            }
+
+            .card:hover
+            {
+                background-color:#dedede;
+            }
+
+            .card img
+            {
+                width:100%;
+                height: 70%;
+                border-radius:6px;
+                margin-bottom:10px;
+            }
+
+            .song-title
+            {
+                font-size:15px;
+                font-weight:bold;
+            }
+
+            .artist
+            {
+                font-size:13px;
+                color:#b3b3b3;
+            } 
+            
+            input
+            {
+                border-radius: 25px;
+                padding: 12px;
+                border: rgb(14, 14, 14);
+            }   
+        </style>
+    </head>
+
+    <body>
+
+        <div class="sidebar">
+            <div class="logo">Music</div>
+            <div class="nav-links">
+                <input type = "search" placeholder="search for songs">
+                <a href="home.html">Home</a>
+                <a href="lib.html">Your Library</a>
+                <a href = "profile.html">Profile</a>
+                <a href = "premium.html">Premium</a>  
+            </div>
+        </div>
+        <div class="main">
+            <div class="header">Trending Now Telugu</div>
+
+            <div class="songs">
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/00cE2yTZLjn2AKjHttfNfd"><img src="https://imgs.search.brave.com/ZK7k6Qt-VXDYKr96G_yH3BD612_8Ve1E-Vg080u-JZk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90cmFj/a3RvbGx5d29vZC5j/b20vd3AtY29udGVu/dC91cGxvYWRzLzIw/MjUvMTAvbWVlc2Fh/bGEtcGlsbGEtaXMt/YS1jaGFydGJ1c3Rl/ci0xNzYwNDQ1MTg2/OTk0LTY5Nng1MjYu/anBlZw"></a>
+                    <div class="song-title">Meesaala pilla</div>
+                    <div class="artist">Bheems Ceciroleo</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/41GTIflnHCWqHgYq7israx"><img src="https://imgs.search.brave.com/3ais93AHm6t9hDPQa3BO_g1fPrUxpfCiSiOyoGprHwU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tYXNz/dGFtaWxhbi5jb20u/c2UvdXBsb2FkX2Zp/bGUvMy8xOS8xMjU5/LzIzMHgyMzAvdGh1/bWJfNjkwZGYyNDAx/NWIyNi53ZWJw"> </a>
+                    <div class="song-title">Chikiri Chikiri</div>
+                    <div class="artist">A.R.Rahman</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/6I8FegdCnZT274IiOTybQH"><img src="https://imgs.search.brave.com/7QZtcg7JFsYobpxqAu-Y-FAcNCWdgWRZ9OHC2ytx8y0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hMTAu/Z2FhbmFjZG4uY29t/L2duX2ltZy9hbGJ1/bXMvOU1BV2U5N1d5/Si9NQVdlNGtBRzN5/L3NpemVfbS5qcGc"> </a>
+                    <div class="song-title">Vellipomaake</div>
+                    <div class="artist">Sid Sriram</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/7gVqTSJ4Mr5uKkM9yhQKop"><img src="https://imgs.search.brave.com/qUq5lLiWaqowOZitq2B3ROk9za181QZ52BKSMp3tonI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jLnNh/YXZuY2RuLmNvbS8x/MDUvT3JhbmdlLVRl/bHVndS0yMDA2LTIw/MjEwNjI0MTgwMzAy/LTUwMHg1MDAuanBn"> </a>
+                    <div class="song-title">Rooba Rooba</div>
+                    <div class="artist">Shahil Hada</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/6O1VWYPfl85dDeKiaCJKza"><img src="https://imgs.search.brave.com/6ojVy9UEdMA07LMZv_djSUplmol8jkhzz8Gz6S0rZzg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbXBy/b3h5LnN0YXJtYWtl/cnN0dWRpb3MuY29t/L3Rvb2xzL2ltLzM2/MHgvcHJvZHVjdGlv/bi9jb3Zlcl9pbWcv/ZTg3NTQ0MDcwMTk5/ODAwODg5MzMzYTU0/NmUzNGRjOGQuanBn"> </a>
+                    <div class="song-title">Chiru Chiru</div>
+                    <div class="artist">Yuvan Shankar</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/6ZjyKXvQIwalLNmJo3exz3"><img src="https://upload.wikimedia.org/wikipedia/en/3/3f/Monica_%28Coolie_song%29_cover.jpg"> </a>
+                    <div class="song-title">Monica</div>
+                    <div class="artist">Anirudh Ravichander</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/0iLgVMCi8KCTF9e6QbKvSl"><img src="https://imgs.search.brave.com/P-G7j2XkQkka0SI_6mYsgcZ7mPCJzAQoHGjRpuq0a94/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wYWdh/bGFsbC5jb20vd3At/Y29udGVudC91cGxv/YWRzL1ByZW1hLVZl/bGx1dmEtSGl0LTMt/cGFnYWxhbGwuY29t/Xy5qcGc"> </a>
+                    <div class="song-title">Prema Velluva</div>
+                    <div class="artist">Micky J.Meyer</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/1xiqTTENpd5SVPhWe4Mha0"><img src="https://imgs.search.brave.com/I9ivsdu2PL1E0HMsQWZWg5UQL-ZqojTFTMkYANUXUKs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9ibG9n/Z2VyLmdvb2dsZXVz/ZXJjb250ZW50LmNv/bS9pbWcvYi9SMjl2/WjJ4bC9BVnZYc0Vq/YW9pS2lXSEJCOFJh/ZFRncHlGbUdORkh3/WVpvOWpJd3Rmdi02/UFY5MVlLZW5pRkcy/MmpnVGdxMU1tekly/ODBCMWVmbG1SaHhI/cV9SSm1qMUJNWmpt/cEozNG9jZjc2M0pV/Wk4zRm9Od0ltbzhO/eGJKemtxaS0waTk0/VmpLUFpkdDBwek5G/bFVvYW1McXQyYS00/bklFVkJpcjBNanlH/M2RLQkdpcjZSWTlM/VGI0X2ZodzdQcWYw/SWZtSmFFVU0vczUw/MC9NYWxsaWthLUdh/bmRoYS1UZWx1c3Ut/S2FkYS1UZWx1Z3Ut/MjAyNS5qcGc"> </a>
+                    <div class="song-title">Mallika Gandha</div>
+                    <div class="artist">Thaman S,Sid Sriram</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/1bxzr3JK05fMTcweGAZUHp"><img src="https://imgs.search.brave.com/GjlgnPiiIu4M6t3iWRO0516Z5BWqrCAgmbdVg8QkkF4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzQxLzhj/LzgzLzQxOGM4Mzky/MTU0ZDg4YzIwZjAz/ODJhNjY2MWU0ZTQw/LmpwZw"> </a>
+                    <div class="song-title">Chuttamalle</div>
+                    <div class="artist">Shilpa Rao</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/565bXJPlrXSq5O2aVGUr0D"><img src="https://imgs.search.brave.com/fm0YOFh0DrMZBAaoljNisH3Lrq6CJ9Hc1qqQWfwFfaY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wZW5k/dWphdHQuY29tLnNl/L3VwbG9hZHMvYWxi/dW0vdGhleS1jYWxs/LWhpbS1vZy10aGFt/YW4tcy53ZWJw"> </a>
+                    <div class="song-title">Guns and Roses</div>
+                    <div class="artist">Thaman S</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/2W7nhORqSy1QD4fETZmZmb"><img src="https://imgs.search.brave.com/VuxIhqK1x0mw20p5U9KldpUNKswhAhCX9e9cIFvGRW4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wZW5k/dWphdHQuY29tLnNl/L3VwbG9hZHMvYWxi/dW0vY2hpbm5pLWd1/bmRlbG8tZnJvbS1h/bmRocmEta2luZy10/YWx1a2Eta3Jpc2hu/YS1rYW50aC53ZWJw"> </a>
+                    <div class="song-title">Chinni Gundelo</div>
+                    <div class="artist">Vivek - Mervin</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/5xOEnyX9CddnBbUNLmbW7X"><img src="https://imgs.search.brave.com/s9LUs-dY2dwkMKMz6IzCuRdzmP_1qE-uPSsBsn4R2JA/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tYXNz/dGFtaWxhbi5jb20u/c2UvdXBsb2FkX2Zp/bGUvMy8xOS8xMzA2/LzIzMHgyMzAvdGh1/bWJfNjk0MmM5NzQ4/Yjg1OC53ZWJw"> </a>
+                    <div class="song-title">Sahana Sahana</div>
+                    <div class="artist">Thaman S</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/6UoU44azIuwozt1gnnpy25"><img src="http://imgs.search.brave.com/vvcdCiP5A4tssDWSduOAtp6Vf8tYl6eSSCtlLje43G0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90ZWx1/Z3VjaW5lbWEuY29t/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDI1/LzExL2JoZWVtYXZh/cmFtYmFsbWEuanBn"> </a>
+                    <div class="song-title">Bhimavaram Balma</div>
+                    <div class="artist">Micky J.Meyer</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/7qi2RGLDPwx2aXfknysYLw"><img src="https://imgs.search.brave.com/rycN_PF4iB5vupDFQs6TICnpmtYzJ7cR8EODghixR44/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9ibG9n/Z2VyLmdvb2dsZXVz/ZXJjb250ZW50LmNv/bS9pbWcvYi9SMjl2/WjJ4bC9BVnZYc0Vn/SHdUTXFET3ctY1Fo/aTgyeUhwemxSZjUw/bXJ2VG9FQnI3VG55/VXQzaS1YMXAzdmVE/RTNQeFctYkZKTE9K/bkk0Y2tpVGpnWVdo/YnFPazNRTjRGV2pU/em0tZjRPNGxVa1hk/VzNIbDFjaVNzcWFD/dWJpM2ZiVUktSy1S/UlRDd1BSa0FmTE5i/dFUzQjM2QWhrV09D/VTVaTWJjZTFmcXI3/anR6Uk5FWkhMenpT/Z254aWtIMG5oZUt1/elVnUEVkT2MvczUw/MC9Lb3lpbGEtVGVs/dWd1LTIwMjUuanBn"> </a>
+                    <div class="song-title">Koyila </div>
+                    <div class="artist">Vijai Bulganin</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/24wSWZLoKMRZvJVbxHkKMg"><img src="https://imgs.search.brave.com/0UG2muBuDymMzJdghcfze2Jxy4c4TVYbaCeycFbwOJY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zb3Vu/ZHdvcmxkei5jb20v/dXBsb2FkX2ZpbGUv/MTcvMjMweDIzMC90/aHVtYl82ODdhZjk3/NjYxNjEzLndlYnA"> </a>
+                    <div class="song-title">Nuvvunte Chaley</div>
+                    <div class="artist">Vivek - Mervin</div>
+                </div>
+                
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/7co5st66hDblsGOPVNMTv5"><img src="https://imgs.search.brave.com/PlIXoagqhuqIpCzjC307euuiYEEnIWPhlBVZtHhwdl4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hMTAu/Z2FhbmFjZG4uY29t/L2duX2ltZy9hbGJ1/bXMvbUdqS3IxYjZ6/WC9qS3JqTno4b0s2/L3NpemVfbS5qcGc"> </a>
+                    <div class="song-title">Dekhlenge Saala</div>
+                    <div class="artist">Devi Sri Prasad</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/3AaowXAOVVhw5o5sXSZUHg"><img src="https://imgs.search.brave.com/t5Vg_x365YYlme3OpRlaYwzjfgdtupfeN8CCaIuCI_0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hMTAu/Z2FhbmFjZG4uY29t/L2duX2ltZy9hbGJ1/bXMvMHdyYjROM0xn/Ny9yYjRQRWp6YWJM/L3NpemVfbS5qcGc"> </a>
+                    <div class="song-title">Dacoit Kannepettaro</div>
+                    <div class="artist">Raj - Koti</div>
+                </div>
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/7hDDz1jO5AfPCoBl8I3CKY"><img src="https://imgs.search.brave.com/DxNCml-tLKCgGBM7aeXGaGR80EbceLcktD1MbFDVQlo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wZW5k/dWphdHQuY29tLnNl/L3VwbG9hZHMvYWxi/dW0vb20tYmhlZW0t/YnVzaC1zdW5ueS1t/ci53ZWJw"> </a>
+                    <div class="song-title">Anuvanuvuu</div>
+                    <div class="artist">Sunny M.R</div>
+                </div>
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/3yFGyFVnm6aTAIdaxE01aC"><img src="https://imgs.search.brave.com/x_HPhb50_EICqWk6IewzK79Brex-kwg7Cmp15871x7E/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wZW5k/dWphdHQuY29tLnNl/L3VwbG9hZHMvYWxi/dW0vbmFjaGUtbmFj/aGUtZnJvbS10aGUt/cmFqYXNhYWItaGlu/ZGktdGhhbWFuLXMu/d2VicA"> </a>
+                    <div class="song-title">Nache Nache</div>
+                    <div class="artist">Thaman S</div>
+                </div>
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/7yFklz7NkEsgnIzsC08k4q"><img src="https://imgs.search.brave.com/cvLpxvlOX3L_zSRXRQIaNl7p2HHxs-koydrrN3tLjWs/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hMTAu/Z2FhbmFjZG4uY29t/L2duX2ltZy9hbGJ1/bXMvVmROVzBKTUtv/NS9OVzBYME1hUVdv/L3NpemVfbS5qcGc"> </a>
+                    <div class="song-title">Gira Gira Gingiraagirey</div>
+                    <div class="artist">Micky J.Meyer</div>
+                </div>
+                
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/641uWlhT8KRRE74GvDDsxa"><img src="https://imgs.search.brave.com/6JYQccUncYvvgsekRFZ6WI6nVOmBEqtWiqtDiP134LE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9oaW5k/aTIuZGpwdW5qYWIu/YXBwL2NvdmVyL2Ji/a3FXbExXb2prWFpu/Yi1saHh1dEE9PS9y/ZWJlbC1zYWFiLWZy/b20tdGhlLXJhamFz/YWFiLWhpbmRpLWNv/dmVyLWltYWdlLndl/YnA"> </a>
+                    <div class="song-title">Rebel Saab</div>
+                    <div class="artist">Thaman S</div>
+                </div>
+
+                <div class="card">
+                    <a href = "https://open.spotify.com/track/1vkRcRkNTujACs7wdHRBc3"><img src="https://imgs.search.brave.com/M14jiIW1nrVY4qynOHw1qkXa7bNwdBoFtpTfFztHqIE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9rb3No/YWx3b3JsZC5jb20v/c2l0ZXVwbG9hZHMv/dGh1bWIvc2Z0MTE2/LzU3NzIxXzQud2Vi/cA"> </a>
+                    <div class="song-title">NaaNaa Hyraanaa</div>
+                    <div class="artist">Thaman S</div>
+                </div>
+
+        
+            </div>
+        </div>
+    </body>
+</html>

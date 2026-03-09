@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Premium Plans</title>
+
+    <style>
+        *
+        {
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body
+        {
+            background-color:#ffffff;
+            color:rgb(73, 70, 70);
+        }
+
+        .sidebar
+        {
+            width:100%;
+            height:60px;
+            background-color:#ebebeb;
+            padding:15px 40px;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+        }
+
+        .logo
+        {
+            font-size:40px;
+            font-weight:bold;
+            color:#a20e0e;
+        }
+
+        .nav-links a
+        {
+            text-decoration:none;
+            color:#666565;
+            margin-left:25px;
+            font-size:16px;
+        }
+
+        .nav-links a:hover
+        {
+            color:black;
+        }
+
+        .main
+        {
+            padding:40px;
+            text-align:center;
+        }
+
+        .heading
+        {
+            font-size:28px;
+            color:#a20e0e;
+            font-weight:bold;
+            margin-bottom:40px;
+        }
+
+        .plans
+        {
+            display:flex;
+            flex-direction: column;
+            align-items: center;
+            gap:30px;
+        }
+
+        .card
+        {
+            width:80%;
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0px 2px 6px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .card:hover
+        {
+            transform:translateY(-5px);
+            box-shadow:0px 5px 12px rgba(0,0,0,0.2);
+        }
+
+        .title
+        {
+            font-size:20px;
+            font-weight:bold;
+            margin-bottom:10px;
+        }
+
+        .price
+        {
+            font-size:26px;
+            color:#a20e0e;
+            margin-bottom:15px;
+        }
+
+        .features
+        {
+            list-style:none;
+            margin-bottom:20px;
+            text-align:left;
+        }
+
+        .btn
+        {
+            background:#a20e0e;
+            color:white;
+            padding:10px 20px;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        .btn:hover
+        {
+            background:#7d0b0b;
+        }
+
+        input
+        {
+            border-radius: 25px;
+            padding: 12px;
+            border: rgb(14, 14, 14);
+        } 
+
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div class="logo">Music</div>
+        <div class="nav-links">
+            <input type = "search" placeholder="search for songs">
+            <a href="index.html">Home</a>
+            <a href="lib.html">Your Library</a>
+            <a href="profile.html">Profile</a>
+            <a href="premium.html">Premium</a>
+        </div>
+    </div>
+
+    <div class="main">
+        <div class="heading">Choose Your Premium Plan</div>
+
+        <div class="plans">
+
+            <div class="card">
+                <div class="title">Free Plan</div>
+                <div class="price">₹0 / month</div>
+                <ul class="features">
+                    <li>✔ Limited skips</li>
+                    <li>✔ Ads supported</li>
+                    <li>✔ Standard audio quality</li>
+                </ul>
+                <button class="btn">Current Plan</button>
+            </div>
+
+            <div class="card">
+                <div class="title">Individual</div>
+                <div class="price">₹99 / month</div>
+                <ul class="features">
+                    <li>✔ Ad-free music</li>
+                    <li>✔ Unlimited skips</li>
+                    <li>✔ High quality audio</li>
+                    <li>✔ Offline download</li>
+                </ul>
+                <button class="btn">Upgrade</button>
+            </div>
+
+            <div class="card">
+                <div class="title">Family</div>
+                <div class="price">₹179 / month</div>
+                <ul class="features">
+                    <li>✔ 6 Premium accounts</li>
+                    <li>✔ Parental control</li>
+                    <li>✔ Ad-free music</li>
+                    <li>✔ Offline download</li>
+                </ul>
+                <button class="btn">Upgrade</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My Music</title>
+
+    <style>
+        *
+        {
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body
+        {
+            background-color:#ffffff;
+            color:rgb(73, 70, 70);
+        }
+
+        .sidebar
+        {
+            width:100%;
+            height: 60px;
+            background-color:#ebebeb;
+            border: #b3b3b3;
+            padding:15px 40px;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+        }
+
+        .logo
+        {
+            font-size:40px;
+            font-weight:bold;
+            color:#a20e0e;
+        }
+
+        .nav-links a
+        {
+            text-decoration: none;
+            color:#666565;
+            margin-left:25px;
+            font-size:16px;
+        }
+
+        .nav-links a:hover
+        {
+            color:rgb(0, 0, 0);
+        }
+
+        .header
+        {
+            font-weight:bold;
+            color:#a20e0e;
+            font-size:24px;
+            margin-bottom:25px;
+        }
+
+        .main
+        {
+            padding:30px 40px;
+        }
+
+        .container
+        {
+            display:flex;
+            flex-direction: column;
+            gap:15px;
+        }
+
+        .card
+        {
+            background: rgb(255, 255, 255);
+            padding: 20px;
+            margin: 20px;
+            text-align: center;
+        }
+
+        .card img
+        {
+            border-radius: 70%;
+            height: 150px;
+            width: 150px;
+            margin-left: 45px;
+        }
+
+        .card h3
+        {
+            margin-left: 45px;
+            margin-top: 12px;
+        }
+
+        .card1 
+        {
+            width: 60%;
+            margin: 10px auto;
+            background: white;
+            padding: 20px;
+        }
+        .card1 li
+        {
+            margin-bottom: 13px;
+        }
+
+        .card1 h1
+        {
+            margin-bottom: 15px;
+        }
+
+        .card1:hover
+        {
+            box-shadow: 0px 3px 3px #666565;
+            background: #d3d1d1;
+        }
+
+        input
+        {
+            border-radius: 25px;
+            padding: 12px;
+            border: rgb(14, 14, 14);
+        } 
+
+    </style>
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="logo">Music</div>
+        <div class="nav-links">
+            <input type = "search" placeholder="search for songs">
+            <a href="index.html">Home</a>
+            <a href="lib.html">Your Library</a>
+            <a href="profile.html">Profile</a>
+            <a href="premium.html">Premium</a>  
+        </div>
+    </div>
+        
+    <div class="main">
+        <div id="profile" class="header">Profile</div>
+
+        <div class="container">
+            <div class="card">
+                <img src="img.png">
+                <h3>Hymavathy</h3>
+            </div>
+
+            <div class="card1">
+                <h1>Personal Information</h1>
+
+                <ul>
+                    <li><strong>Username:</strong> Hymavathy</li>
+                    <li><strong>Email:</strong> chunduri.hymavathy@klh.edu.in</li>
+                    <li><strong>Gender:</strong> Female</li>
+                </ul> 
+            </div>
+
+            <div class = "card1">
+                <h1>Account Details</h1>
+                
+                <ul>
+                    <li><strong>Full Name:</strong> Hymavathy Chunduri</li>
+                    <li><strong>Date of Birth:</strong> 10 May 2008</li>
+                    <li><strong>Location of User:</strong> Hyderabad</li>
+                    <li><strong>Started using since:</strong> 25 November 2012</li>
+                    <li><strong>Subscription:</strong> Free Plan</li>
+                </ul>
+            </div>
+
+            <div class = "card1">
+                <h1>Music Preferences</h1>
+                <ul>
+                    <li><strong>Favorite Genre:</strong> Old Melody</li>
+                    <li><strong>Favorite Artists:</strong><br>
+                        <ol>
+                            <li>      Anurag Kulkarni</li>
+                            <li>      Anirudh Ravichander</li>
+                            <li>      Sid Sriram</li>
+                        </ol>
+                    </li>
+                    <li><strong>Favorite Language:</strong> Telugu</li>
+                    <li><strong>Most Played:</strong> Pilla raa</li>
+                </ul>
+            </div>
+
+            <div class = "card1">
+                <h1>Listening Statistics</h1>
+
+                <ul>
+                    <li><Strong>Songs Played This Year:</Strong> 5,125</li>
+                    <li><Strong>Listening Hours:</Strong> 144 hrs</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
